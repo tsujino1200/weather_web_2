@@ -1,0 +1,104 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: rgb(240, 240, 240);
+  color: rgb(0, 0, 0);
+}
+
+.container {
+  width: 420px;
+  margin: 60px auto;
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.panel {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(240, 240, 240);
+  padding: 24px;
+}
+
+.buttons {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+button {
+  border: 1px solid rgb(100, 100, 100);
+  background-color: rgb(240, 240, 240);
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+button:hover { background-color: rgb(220, 220, 220); }
+
+
+.dialog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgb(100, 100, 100);
+  padding: 24px;
+}
+
+.weatherIcon img {
+  width: 200px;
+  height: 200px;
+}
+.weatherLabel {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.diText {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.subInfo {
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+
+.error {
+  border: 1px solid rgb(255, 0, 0);
+  background-color: rgb(255, 200, 200);
+  padding: 16px;
+  white-space: pre-wrap;
+  font-size: 16px;
+}
+
+/*追加要素*/
+
+.mapWrap {
+  margin-bottom: 16px;
+  border: 1px solid rgb(100, 100, 100);
+  position: relative;
+  overflow: hidden;
+}
+
+.mapWrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mapMarker {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: rgb(255, 0, 0);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.mapHint {
+  margin-top: 18px;
+  font-size: 12px;
+}
